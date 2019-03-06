@@ -1,2 +1,2 @@
 # Developers Role 
-The Project we are going to create as in group will be about Film review website. 
+The Project we are going to create as in group will be about Film review website. To create this project we got two jobs role which is Developer role and system analyst from those roles I got the 
