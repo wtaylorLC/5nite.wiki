@@ -1,0 +1,2 @@
+# Systems Analyst/Coordinator role
+The project which we are going to create within our group is about film reviewing website. There are two job roles from which my job role includes duties like analysing, modelling and designing the system. I will also be in charge of keeping the project information neat and tidy within the GitHub. I will also need to make sure that documentation matches the system.
