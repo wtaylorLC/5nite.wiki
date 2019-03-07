@@ -1,2 +1,2 @@
 # Developers Role 
-The Project we are going to create as in group will be about Film review website. To create this project we got two jobs role which is Developer role and system analyst from those roles I got the 
+The Project we are going to create as in group will be about Film review website. To complete this project we got two jobs role which is Developer role and system analyst from those roles I got the system developer role. As a developer, I have ownership of one or more issues for the project and also have to help other developers in my group to improve some of their code by pushing some modification back into the repository. I got the responsibility to make sure that code should interface clearly with the parts of the system owned by other developers.
